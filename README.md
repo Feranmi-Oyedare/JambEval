@@ -127,17 +127,6 @@ package does the same experiments as a repeatable command.
 - The original notebooks kept only the scores, not each question's answer. Re-running gives results close to the reported ones, but not identical.
 - English and Geography had no subject-specific few-shot prompt in the original code. They use the general examiner prompt in `prompts.py`.
 
-## Citation
-
-```bibtex
-@inproceedings{oyedare2025jambeval,
-  title     = {{JAMB-Eval}: A Benchmark for Assessing Large Language Models Using Nigerian University Entrance Examinations},
-  author    = {Oyedare, Feranmi A. and Akinfaderin, Adewale},
-  booktitle = {13th Data Science Africa Workshop (DSA 2025)},
-  year      = {2025}
-}
-```
-
 ## Data availability
 
 The cleaned question dataset is available for research use on request:
