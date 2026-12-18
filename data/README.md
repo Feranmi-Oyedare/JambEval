@@ -2,7 +2,7 @@
 
 The question files are **not** in this repository. UTME past questions are
 material of the Joint Admissions and Matriculation Board (JAMB), so the
-cleaned dataset is shared for research use on request: contact [name] at [email].
+cleaned dataset is shared for research use on request: contact help@hamoye.org.
 
 ## Layout
 

@@ -130,4 +130,4 @@ package does the same experiments as a repeatable command.
 ## Data availability
 
 The cleaned question dataset is available for research use on request:
-[name] at [email].
+help@hamoye.org.
