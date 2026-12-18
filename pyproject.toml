@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jambeval"
+version = "0.1.0"
+description = "Benchmarking open LLMs on Nigerian UTME (JAMB) past questions"
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.0",
+  "scikit-learn>=1.3",
+  "statsmodels>=0.14",
+  "tqdm",
+  "langchain-core>=0.3",
+  "langchain-ollama>=0.3",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyter", "matplotlib", "seaborn", "wordcloud", "openpyxl",
+             "docx2python", "docx2txt", "pillow", "openai", "python-dotenv"]
+dev = ["pytest"]
+
+[project.scripts]
+jambeval = "jambeval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

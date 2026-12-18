@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Question data is shared on request, not committed (see data/README.md)
+data/**/*.csv
+data/**/*.docx
+data/**/*.png
+data/**/*.jpg
+data/**/*.jsonl
+
+# Run outputs
+outputs/
+
+.DS_Store
